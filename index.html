@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snake Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<h1>Snake</h1>
+<div class="scoreboard">
+<div>점수: <span id="score">0</span></div>
+<div>최고점수: <span id="high">0</span></div>
+</div>
+<canvas id="board" width="400" height="400"></canvas>
+<div class="controls">
+<button id="start">시작</button>
+<button id="pause">일시정지</button>
+<button id="reset">리셋</button>
+<div class="hint">화살표 키로 조작</div>
+</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
